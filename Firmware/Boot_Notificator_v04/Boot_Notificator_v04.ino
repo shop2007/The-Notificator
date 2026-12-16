@@ -1,9 +1,10 @@
 /*
- Quando tutto è concluso, il wifi è configurato, ed attende aggiornamento OTA, se invio stringa "CleanAll" 
- cancella tutta la EEPROM e riparte
+ NOTA SVILUPPATORE Quando tutto è concluso, il wifi è configurato, ed attende aggiornamento OTA, 
+ se invio stringa "CleanAll" cancella tutta la EEPROM e riparte
  ESP32-C3: configurazione Wi-Fi da seriale e aggiornamento OTA da browser.
  Al reset prova le credenziali Wi-Fi salvate e avvia la scansione se la
- connessione non riesce. Il comando 16 riavvia la scelta della rete.
+ connessione non riesce. 
+ Il comando 16 riavvia la scelta della rete.
  Con Wi-Fi connesso e OTA pronta, il comando seriale CleanAll cancella la EEPROM e riavvia.
  Monitor Seriale: 115200 baud, terminatore "Nuova riga" oppure "Entrambi NL e CR".
  OTA: http://<IP mostrato sulla seriale>/, utente admin, password PIN5N in EEPROM
