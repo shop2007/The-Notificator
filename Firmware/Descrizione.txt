@@ -1,0 +1,2 @@
+Boot_Notificator_vxx contiene l'ultimo firmware per inizializzare la scheda che di seguito si aggiornerà OTA
+
