@@ -8,7 +8,7 @@ pilotare una sirena.
 La configurazione e i comandi operativi sono disponibili da terminale Bluetooth
 LE oppure da monitor seriale USB.
 
-![Layout indicativo della scheda Telegram Notificator](img/pcb-layout.png)
+![Layout indicativo della scheda Telegram Notificator](IMG/pcb-layout.png)
 
 ## Funzioni
 
@@ -33,18 +33,36 @@ La scheda usa un modulo ESP32-C3 Mini e un regolatore integrato. La
 documentazione del progetto indica alimentazione nominale a 12 V DC e intervallo
 ammesso di 6,5–36 V DC. Il relè per la sirena è opzionale.
 
-![Scheda assemblata nel contenitore](img/notificator-box.png)
+![Scheda assemblata nel contenitore](IMG/notificator-box.png)
 
-Gli schemi seguenti illustrano due esempi d'uso. Verificare sempre serigrafie,
-polarità e revisione effettiva del PCB prima di cablare.
+Verificare sempre serigrafie, polarità e revisione effettiva del PCB prima di
+cablare.
 
-### Sensore PIR
+## Schemi applicativi
 
-![Schema di collegamento con sensore PIR](img/wiring-pir-sensor.jpeg)
+I cinque schemi illustrano possibili applicazioni del Notificator. I collegamenti
+sono indicativi e vanno verificati sul PCB e sui dispositivi effettivamente
+utilizzati.
 
-### Contatto magnetico
+### Camper con sensore PIR
 
-![Schema di collegamento con contatto magnetico](img/wiring-magnetic-contact.png)
+![Schema applicativo per camper con sensore PIR](IMG/wiring-pir-sensor.jpeg)
+
+### Camper con contatto magnetico
+
+![Schema applicativo per camper con contatto magnetico](IMG/wiring-magnetic-contact.png)
+
+### Sensore PIR con sirena opzionale
+
+![Schema applicativo con sensore PIR e sirena](IMG/schema-pir-con-sirena.png)
+
+### Antifurto domestico
+
+![Schema di collegamento a una centrale antifurto e alla sirena](IMG/schema-antifurto-domestico.png)
+
+### Richiesta SOS con radiocomando
+
+![Schema applicativo SOS con radiocomando](IMG/schema-sos-radiocomando.png)
 
 > **Sicurezza:** il progetto è indicato per uso interno (IP20). Su un automezzo
 > il collegamento all'impianto elettrico deve essere eseguito da personale
