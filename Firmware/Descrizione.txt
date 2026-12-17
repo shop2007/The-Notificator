@@ -1,2 +1,8 @@
+Notificator_Ultima_Versione_Firmware contiene l'ultima versione firmware
+
 Boot_Notificator_vxx contiene l'ultimo firmware per inizializzare la scheda che di seguito si aggiornerà OTA
 
+Test_connessione_wifi_esp32 consente di provare la esp32 quando ci sono problematiche di connessione
+
+test_pcb_notificator COnsente di collaudare l'hardware
+ 
