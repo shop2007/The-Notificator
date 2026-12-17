@@ -73,7 +73,7 @@ utilizzati.
 ## Firmware
 
 Il repository firmware e le relative istruzioni sono disponibili in
-[The Notificator](https://github.com/shop2007/The-Notificator/). Fare
+[The Notificator](https://github.com/shop2007/The-Notificator/tree/main/Firmware). Fare
 riferimento ai file e alle release pubblicati lì per bootloader, firmware e
 versioni aggiornate: questo README descrive il progetto hardware e l'uso, non
 sostituisce le istruzioni specifiche della release.
@@ -134,14 +134,6 @@ firmware e su una rete fidata. La procedura documentata usa HTTP non cifrato:
 non esporre la pagina OTA a Internet o a reti non fidate e rimuovere il jumper
 di manutenzione al termine.
 
-## Protezione delle credenziali
-
-- Non inserire nel repository token Telegram, Chat ID privati, password Wi-Fi,
-  PIN, indirizzi MAC o stringhe di configurazione personali.
-- Configurare i propri valori direttamente sul dispositivo; nel codice e negli
-  esempi pubblici usare soltanto segnaposto.
-- Se un token reale è stato pubblicato per errore, revocarlo con BotFather e
-  generarne uno nuovo.
 
 ## WhatsApp
 
